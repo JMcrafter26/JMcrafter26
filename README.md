@@ -142,7 +142,7 @@ interests:
 
 ## ⏳ Year Progress
 
-⏳ **Year Progress:** { █████████████████████████████▁ } 97.31% as on ⏰ 22-Dec-2026
+⏳ **Year Progress:** { █████████████████████████████▁ } 97.58% as on ⏰ 23-Dec-2026
 
 <img src="assets/light.gif" width="100%">
 
